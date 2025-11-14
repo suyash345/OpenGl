@@ -1,0 +1,10 @@
+﻿  application.cpp
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  Generating code
+  All 220 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+glew32s.lib(glew.obj) : warning LNK4099: PDB 'vc120.pdb' was not found with 'glew32s.lib(glew.obj)' or at 'C:\Users\suyas\source\repos\OpenGLCherno\x64\Release\vc120.pdb'; linking object as if no debug info
+  OpenGLCherno.vcxproj -> C:\Users\suyas\source\repos\OpenGLCherno\x64\Release\OpenGLCherno.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

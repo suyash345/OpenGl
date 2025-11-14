@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\suyas\\source\\repos\\OpenGLCherno\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86C88BB4-061D-401A-9B13-CF9D94D44F90}|OpenGLCherno.vcxproj|C:\\Users\\suyas\\source\\repos\\OpenGLCherno\\src\\application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{86C88BB4-061D-401A-9B13-CF9D94D44F90}|OpenGLCherno.vcxproj|solutionrelative:src\\application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C88BB4-061D-401A-9B13-CF9D94D44F90}|OpenGLCherno.vcxproj|C:\\Users\\suyas\\source\\repos\\OpenGLCherno\\res\\shaders\\Basic.glsl||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{86C88BB4-061D-401A-9B13-CF9D94D44F90}|OpenGLCherno.vcxproj|solutionrelative:res\\shaders\\Basic.glsl||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Microsoft.CppBuild.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets",
+              "ViewState": "AgIAAMEBAAAAAAAAAAAIwM4BAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-14T01:17:26.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "application.cpp",
+              "DocumentMoniker": "C:\\Users\\suyas\\source\\repos\\OpenGLCherno\\src\\application.cpp",
+              "RelativeDocumentMoniker": "src\\application.cpp",
+              "ToolTip": "C:\\Users\\suyas\\source\\repos\\OpenGLCherno\\src\\application.cpp",
+              "RelativeToolTip": "src\\application.cpp",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-12T00:03:28.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Basic.glsl",
+              "DocumentMoniker": "C:\\Users\\suyas\\source\\repos\\OpenGLCherno\\res\\shaders\\Basic.glsl",
+              "RelativeDocumentMoniker": "res\\shaders\\Basic.glsl",
+              "ToolTip": "C:\\Users\\suyas\\source\\repos\\OpenGLCherno\\res\\shaders\\Basic.glsl",
+              "RelativeToolTip": "res\\shaders\\Basic.glsl",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-13T12:52:41.107Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
